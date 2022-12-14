@@ -20,9 +20,9 @@ We need to figure out what fields in the database we want to keep. Most of it is
 
 Once we've got the groundwork setup, we can move forward with the daunting task of updating/adding monster info. Time consuming, but a work that will be noticed by users and appreciated for, none the less.
 
-##Credits
+## Credits
 
-Iryoku for creating the original Infobar Plugin for Windower
+Iryoku for creating the original Infobar Plugin for Windower (if I'm wrong, apologies! First name I could find at all regarding the original plugin!)
 
 Iyouboushi for previous contributions to the Infobar Monster Database (https://iyouffxi.wordpress.com/category/programs/infobar/)
 
